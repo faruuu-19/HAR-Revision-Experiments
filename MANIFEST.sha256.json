@@ -1,4 +1,5 @@
 {
+  ".gitattributes": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992",
   ".gitignore": "997d263db1e0a533ac4897c82e8c0543bf5acdee293da4215fb99cef60d8b68b",
   "analyze_heldout_clusters.py": "c363b87e0bce1858f564e8dc9f9b924195f7a7a85ce5b67508c38b10b754007c",
   "build_column_plots.py": "55b958ad62d7f0cb9404de2ac90f354850f39418a9589479a305ab52d8d6a601",
@@ -198,5 +199,6 @@
   "test_evaluation_cpu_v1/runs/wisdm/single_scale/seed_43/test_predictions.csv": "06d4381b7e2e04be9b4ffd8d3f4894d7f7cc5ac8f703959b2fd82ff349853165",
   "test_evaluation_cpu_v1/runs/wisdm/single_scale/seed_44/test_metrics.json": "e7acfe743dec355899d154f53a0b6f5efa2bab8e6e19e569a02903a8dbca700c",
   "test_evaluation_cpu_v1/runs/wisdm/single_scale/seed_44/test_predictions.csv": "cb9bae26e7330a7e90bdac101adeb36f383a9375f01b91f73eb78f29b8a3c4cc",
-  "verification/original_checkpoint_verification.json": "7e5c9d8dce6618e267fcad6e644feba828e89d9b26a9b5ab0fc6429c36ec78b7"
+  "verification/original_checkpoint_verification.json": "7e5c9d8dce6618e267fcad6e644feba828e89d9b26a9b5ab0fc6429c36ec78b7",
+  "verification/published_result_verification.json": "aec1e205e2a2b1f3004d17444bf2f4283b7a336b34eb77da45abc202ce3b88bc"
 }
