@@ -1,0 +1,17 @@
+{
+  "version": "revision-2-original-scope",
+  "script_sha256": "2cfed32c7c9f2400849934acce1ae0213e28166ef11641bcdbc02505dedc3f0a",
+  "dataset": "uci",
+  "variant": "full6",
+  "seed": 44,
+  "manifest_sha256": "3b8bad0f88c3493f54dd0b6f5b6d41f2eb0c3ab7e66115e9f220946b4686f53a",
+  "epochs": 100,
+  "batch_size": 128,
+  "lr": 0.0003,
+  "patience": 15,
+  "parameters": 872462,
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "evaluation_protocol": "official_uci_subject_test_validation_from_train",
+  "training_recipe": "original full v2: AdamW, OneCycleLR, smoothing 0.1, original augmentation"
+}

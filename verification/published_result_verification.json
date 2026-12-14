@@ -1,0 +1,16 @@
+{
+  "heldout_evaluations_verified": 27,
+  "prediction_hashes_verified": true,
+  "checkpoint_hashes_recorded_not_recomputed": true,
+  "accuracy_and_macro_f1_recomputed": true,
+  "three_seed_means_and_sample_std_verified": true,
+  "identical_paired_test_examples_verified": true,
+  "effect_sizes_and_holm_adjustment_recomputed": true,
+  "test_windows_wisdm": 7845,
+  "test_windows_uci": 2947,
+  "seed_ids": [
+    42,
+    43,
+    44
+  ]
+}

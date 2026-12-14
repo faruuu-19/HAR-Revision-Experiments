@@ -1,0 +1,85 @@
+{
+  "analysis": "Held-out WISDM, conditional on these three frozen trained models per configuration. No unseen-person generalization claim.",
+  "metric": "Difference in window-weighted accuracy averaged across three matched seeds.",
+  "contrasts_A_minus_B": [
+    [
+      "full6",
+      "baseline3"
+    ],
+    [
+      "full3",
+      "baseline3"
+    ],
+    [
+      "full6",
+      "full3"
+    ],
+    [
+      "full3",
+      "no_cnn"
+    ],
+    [
+      "full3",
+      "single_scale"
+    ],
+    [
+      "full3",
+      "no_outer_skip"
+    ],
+    [
+      "full3",
+      "no_se"
+    ],
+    [
+      "full3",
+      "mean_pool"
+    ]
+  ],
+  "seed_ids": [
+    42,
+    43,
+    44
+  ],
+  "cluster": "Participant; all windows and three seeds for a participant stay together.",
+  "permutation": "Two-sided paired participant-block model-label swaps; 99999 Monte Carlo draws, add-one p-value.",
+  "confidence_interval": "95% percentile paired participant-cluster bootstrap, 20000 resamples. Conditional on the three trained seeds; does not establish uncertainty over all possible training runs.",
+  "multiplicity": "Holm correction over the eight listed accuracy comparisons; alpha .05.",
+  "secondary": "Macro-F1, per-class metrics and confusion matrices are descriptive; no unplanned significance search.",
+  "development_limitation": "Protocol and comparisons were developed using validation results; held-out predictions were not available when this plan was recorded.",
+  "inference_environment": {
+    "torch": "2.15.0+cpu",
+    "device": "cpu",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0"
+  },
+  "training_environment": "Recorded separately in original configs; original CUDA/PyTorch2.14.1 training files are preserved unchanged.",
+  "checkpoint_hashes": {
+    "01_WISDM_baseline\\runs\\wisdm\\baseline3\\seed_42": "b1b025889bc770856be79dac86a206cb2b959bc8231b0a0148d3029608903d34",
+    "01_WISDM_baseline\\runs\\wisdm\\baseline3\\seed_43": "68b9d523f846e658d3ba95cab49418ded2274c16f22ddcd8fe9bd0b6c9455829",
+    "01_WISDM_baseline\\runs\\wisdm\\baseline3\\seed_44": "2a442a5f289653f88f57012a2b0bac667ffcafc6b4ce8c4c191ecc8967579929",
+    "02_WISDM_full_accel\\runs\\wisdm\\full3\\seed_42": "cb934b0ca6a52c6dbe202ba78b7fc91899fb523a50baad001de7a3844d00d8e0",
+    "02_WISDM_full_accel\\runs\\wisdm\\full3\\seed_43": "8e0e65e7a6be65bff250e63e6b7e51c74a69ca2ab63bc296300846dc71b5b612",
+    "02_WISDM_full_accel\\runs\\wisdm\\full3\\seed_44": "5d20018b28a8821d077a3addf8b30f7774a3621a63be496bc45223018bf82a46",
+    "03_WISDM_full_accel_gyro\\runs\\wisdm\\full6\\seed_42": "0700d261f20d9252954222630550c735367209378e01eb467a8f5acba6cc3d29",
+    "03_WISDM_full_accel_gyro\\runs\\wisdm\\full6\\seed_43": "dfe2dc91000f4b7ce006d2d57277470e0d8819a87a64a689af9d0a8763d39a7a",
+    "03_WISDM_full_accel_gyro\\runs\\wisdm\\full6\\seed_44": "d4eb410f2dda02359b113001594a9c08459f889d8ce723d6e16b0b7e51cd3428",
+    "04_WISDM_no_CNN\\runs\\wisdm\\no_cnn\\seed_42": "1bcf652a719283e51b149e99685c749450e12040199000afc1fc9eeb3c2ac5d0",
+    "04_WISDM_no_CNN\\runs\\wisdm\\no_cnn\\seed_43": "f0e14773eacf9703e8628402cc6da17a10e8bd6db5899914a7d8069004ec03e2",
+    "04_WISDM_no_CNN\\runs\\wisdm\\no_cnn\\seed_44": "6d205ae232c68b6ad127a37ac7393af720cdde8d2f0e874982ca08ad55c71c2f",
+    "05_WISDM_single_scale\\runs\\wisdm\\single_scale\\seed_42": "1ebbacc2e0de12ca73eaef0d55bdee6e81affdf0d07e3d24d8a04b6cb867ce6c",
+    "05_WISDM_single_scale\\runs\\wisdm\\single_scale\\seed_43": "94ac0e9225ca08f4945c6a53a6c06f7d9c9042b1c7efd6836281dcc3a7cc8459",
+    "05_WISDM_single_scale\\runs\\wisdm\\single_scale\\seed_44": "f02026d3793ac34d68bbaf544667151432bc6d70aea69ffb55d7ceb7157ecf9a",
+    "06_WISDM_no_outer_skip\\runs\\wisdm\\no_outer_skip\\seed_42": "204c5252da555245a8d9f326bc39d87e6f6f1eff6037c5ccae5b2d7d15af8202",
+    "06_WISDM_no_outer_skip\\runs\\wisdm\\no_outer_skip\\seed_43": "43e23334ad44a6e7994691b24f0aacbca893102c2d7c52a9354b4d883e7695f7",
+    "06_WISDM_no_outer_skip\\runs\\wisdm\\no_outer_skip\\seed_44": "38eb8a580848d583ae1014639da6bc75d00f527dff6316758a6d638c77e56c7c",
+    "07_WISDM_no_SE\\runs\\wisdm\\no_se\\seed_42": "a7bee74aea73521768cffd61686d14265c317e438fcb0793953c7d1de55032cd",
+    "07_WISDM_no_SE\\runs\\wisdm\\no_se\\seed_43": "da265db1a497865527dc17320c49f3cdaa2f8d1af5d33fc8a798b9a72227fcef",
+    "07_WISDM_no_SE\\runs\\wisdm\\no_se\\seed_44": "0d3dd367393087e6c07587d1c09ac9ae84d522f6006dfe2c606b8f0bf4c98f97",
+    "08_WISDM_mean_pool\\runs\\wisdm\\mean_pool\\seed_42": "af7fe3bf01e94f8ea0944940a18fb28e3df520a7a035aaaa99d2ab7e40dbf467",
+    "08_WISDM_mean_pool\\runs\\wisdm\\mean_pool\\seed_43": "8e615288342cea6144866281d86aa68ce84a8b75ac12362323dde80bd7d0c741",
+    "08_WISDM_mean_pool\\runs\\wisdm\\mean_pool\\seed_44": "6685fca2b08b259476acf83da39d75da09d9a395d0230857178ab90822af7826",
+    "09_UCI_HAR_full\\runs\\uci\\full6\\seed_42": "c90df15975ae4ca6ca645465298d67c5c907d1779540ee81803188c26ea8bfc7",
+    "09_UCI_HAR_full\\runs\\uci\\full6\\seed_43": "81442cd89f7ce77dcef7fa404b4102c25b727831534519c8321f4d5b9ee39998",
+    "09_UCI_HAR_full\\runs\\uci\\full6\\seed_44": "5e51b2907b66d6a2040b243e519a677dea19ab9ca2d30de304ac24442643b5cd"
+  }
+}

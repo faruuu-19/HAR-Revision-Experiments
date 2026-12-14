@@ -1,0 +1,133 @@
+{
+  "dataset": "uci",
+  "variant": "full6",
+  "seed": 42,
+  "accuracy": 0.9406175771971497,
+  "macro_f1": 0.9427186833134895,
+  "loss": 0.25782080148898184,
+  "evaluated_examples": 2947,
+  "checkpoint_epoch": 43,
+  "best_checkpoint_sha256": "c90df15975ae4ca6ca645465298d67c5c907d1779540ee81803188c26ea8bfc7",
+  "prediction_sha256": "109633dc3c5c049f95570071572709b1c9b0f200a2f061b264cb2fa554f5682f",
+  "source_config": {
+    "version": "revision-2-original-scope",
+    "script_sha256": "2cfed32c7c9f2400849934acce1ae0213e28166ef11641bcdbc02505dedc3f0a",
+    "dataset": "uci",
+    "variant": "full6",
+    "seed": 42,
+    "manifest_sha256": "3b8bad0f88c3493f54dd0b6f5b6d41f2eb0c3ab7e66115e9f220946b4686f53a",
+    "epochs": 100,
+    "batch_size": 128,
+    "lr": 0.0003,
+    "patience": 15,
+    "parameters": 872462,
+    "device": "cuda",
+    "torch": "2.14.1+cu130",
+    "evaluation_protocol": "official_uci_subject_test_validation_from_train",
+    "training_recipe": "original full v2: AdamW, OneCycleLR, smoothing 0.1, original augmentation"
+  },
+  "inference_torch": "2.15.0+cpu",
+  "inference_device": "cpu",
+  "seconds": 41.42965980000736,
+  "confusion_matrix": [
+    [
+      495,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      471,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      15,
+      405,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      434,
+      32,
+      25
+    ],
+    [
+      0,
+      0,
+      0,
+      19,
+      504,
+      9
+    ],
+    [
+      0,
+      0,
+      0,
+      40,
+      34,
+      463
+    ]
+  ],
+  "report": {
+    "Walking": {
+      "precision": 1.0,
+      "recall": 0.9979838709677419,
+      "f1-score": 0.9989909182643794,
+      "support": 496.0
+    },
+    "Walking Upstairs": {
+      "precision": 0.9691358024691358,
+      "recall": 1.0,
+      "f1-score": 0.9843260188087775,
+      "support": 471.0
+    },
+    "Walking Downstairs": {
+      "precision": 0.9975369458128078,
+      "recall": 0.9642857142857143,
+      "f1-score": 0.9806295399515738,
+      "support": 420.0
+    },
+    "Sitting": {
+      "precision": 0.8803245436105477,
+      "recall": 0.8839103869653768,
+      "f1-score": 0.8821138211382115,
+      "support": 491.0
+    },
+    "Standing": {
+      "precision": 0.8842105263157894,
+      "recall": 0.9473684210526315,
+      "f1-score": 0.9147005444646098,
+      "support": 532.0
+    },
+    "Laying": {
+      "precision": 0.93158953722334,
+      "recall": 0.8621973929236499,
+      "f1-score": 0.8955512572533849,
+      "support": 537.0
+    },
+    "accuracy": 0.9406175771971497,
+    "macro avg": {
+      "precision": 0.9437995592386034,
+      "recall": 0.9426242976991858,
+      "f1-score": 0.9427186833134895,
+      "support": 2947.0
+    },
+    "weighted avg": {
+      "precision": 0.9414086910777246,
+      "recall": 0.9406175771971497,
+      "f1-score": 0.9404923848241702,
+      "support": 2947.0
+    }
+  }
+}

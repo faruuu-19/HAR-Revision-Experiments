@@ -1,0 +1,133 @@
+{
+  "dataset": "uci",
+  "variant": "full6",
+  "seed": 44,
+  "accuracy": 0.9348489989820156,
+  "macro_f1": 0.9368343331733726,
+  "loss": 0.26991812802388543,
+  "evaluated_examples": 2947,
+  "checkpoint_epoch": 39,
+  "best_checkpoint_sha256": "5e51b2907b66d6a2040b243e519a677dea19ab9ca2d30de304ac24442643b5cd",
+  "prediction_sha256": "a37b7c068ee8bdf763778ec6135e1e5c74feabb126ee1c01023c2789f22a11b5",
+  "source_config": {
+    "version": "revision-2-original-scope",
+    "script_sha256": "2cfed32c7c9f2400849934acce1ae0213e28166ef11641bcdbc02505dedc3f0a",
+    "dataset": "uci",
+    "variant": "full6",
+    "seed": 44,
+    "manifest_sha256": "3b8bad0f88c3493f54dd0b6f5b6d41f2eb0c3ab7e66115e9f220946b4686f53a",
+    "epochs": 100,
+    "batch_size": 128,
+    "lr": 0.0003,
+    "patience": 15,
+    "parameters": 872462,
+    "device": "cuda",
+    "torch": "2.14.1+cu130",
+    "evaluation_protocol": "official_uci_subject_test_validation_from_train",
+    "training_recipe": "original full v2: AdamW, OneCycleLR, smoothing 0.1, original augmentation"
+  },
+  "inference_torch": "2.15.0+cpu",
+  "inference_device": "cpu",
+  "seconds": 24.2199677000026,
+  "confusion_matrix": [
+    [
+      469,
+      27,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      465,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      8,
+      412,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      438,
+      33,
+      20
+    ],
+    [
+      0,
+      0,
+      0,
+      16,
+      510,
+      6
+    ],
+    [
+      0,
+      0,
+      0,
+      41,
+      35,
+      461
+    ]
+  ],
+  "report": {
+    "Walking": {
+      "precision": 0.997872340425532,
+      "recall": 0.9455645161290323,
+      "f1-score": 0.9710144927536232,
+      "support": 496.0
+    },
+    "Walking Upstairs": {
+      "precision": 0.93,
+      "recall": 0.9872611464968153,
+      "f1-score": 0.9577754891864058,
+      "support": 471.0
+    },
+    "Walking Downstairs": {
+      "precision": 0.988009592326139,
+      "recall": 0.9809523809523809,
+      "f1-score": 0.9844683393070489,
+      "support": 420.0
+    },
+    "Sitting": {
+      "precision": 0.8848484848484849,
+      "recall": 0.8920570264765784,
+      "f1-score": 0.8884381338742392,
+      "support": 491.0
+    },
+    "Standing": {
+      "precision": 0.8823529411764706,
+      "recall": 0.9586466165413534,
+      "f1-score": 0.9189189189189189,
+      "support": 532.0
+    },
+    "Laying": {
+      "precision": 0.946611909650924,
+      "recall": 0.8584729981378026,
+      "f1-score": 0.900390625,
+      "support": 537.0
+    },
+    "accuracy": 0.9348489989820156,
+    "macro avg": {
+      "precision": 0.938282544737925,
+      "recall": 0.937159114122327,
+      "f1-score": 0.9368343331733726,
+      "support": 2947.0
+    },
+    "weighted avg": {
+      "precision": 0.9365937142440028,
+      "recall": 0.9348489989820156,
+      "f1-score": 0.9347844928889281,
+      "support": 2947.0
+    }
+  }
+}

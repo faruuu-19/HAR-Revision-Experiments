@@ -1,0 +1,6 @@
+{
+  "best_val_accuracy": 0.7387812118037367,
+  "epochs_completed": 96,
+  "stop_reason": "early_stopping",
+  "training_validation_seconds": 2372.1077291965485
+}

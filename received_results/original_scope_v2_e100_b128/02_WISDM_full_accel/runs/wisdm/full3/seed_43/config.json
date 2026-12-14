@@ -1,0 +1,17 @@
+{
+  "version": "revision-2-original-scope",
+  "script_sha256": "2cfed32c7c9f2400849934acce1ae0213e28166ef11641bcdbc02505dedc3f0a",
+  "dataset": "wisdm",
+  "variant": "full3",
+  "seed": 43,
+  "manifest_sha256": "06f4d504983a86bab9b7530e5e1f3fce5570da3df0c44cec3e3380262a74c720",
+  "epochs": 100,
+  "batch_size": 128,
+  "lr": 0.0003,
+  "patience": 15,
+  "parameters": 869210,
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "evaluation_protocol": "within_person_raw_blocks_64_16_20",
+  "training_recipe": "original full v2: AdamW, OneCycleLR, smoothing 0.1, original augmentation"
+}

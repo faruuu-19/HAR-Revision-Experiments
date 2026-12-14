@@ -1,0 +1,7 @@
+{
+  "expected_cuda_accuracy": 0.8646760956870962,
+  "observed_cpu_accuracy": 0.8646760956870962,
+  "maximum_allowed_difference": 0.00017461148943600488,
+  "checkpoint_sha256": "0700d261f20d9252954222630550c735367209378e01eb467a8f5acba6cc3d29",
+  "note": "Inference parity check, not tuning. No held-out results inspected before this check."
+}
